@@ -1,0 +1,3 @@
+28;Ótimo
+19;Regular
+54;Péssimo
